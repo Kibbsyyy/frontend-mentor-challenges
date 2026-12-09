@@ -4,11 +4,11 @@ A consolidated repository of my [Frontend Mentor](https://www.frontendmentor.io/
 
 ## Challenges Included
 
-| #   | Challenge                | Live Demo                                                                                       | Source & Notes                             |
-| --- | ------------------------ | ----------------------------------------------------------------------------------------------- | ------------------------------------------ |
-| 01  | **QR Code Component**    | [Live Demo](https://<your-username>.github.io/frontend-mentor-challenges/qr-code-component/)    | [Folder & README](./qr-code-component/)    |
-| 02  | **Blog Preview Card**    | [Live Demo](https://<your-username>.github.io/frontend-mentor-challenges/blog-preview-card/)    | [Folder & README](./blog-preview-card/)    |
-| 03  | **Social Links Profile** | [Live Demo](https://<your-username>.github.io/frontend-mentor-challenges/social-links-profile/) | [Folder & README](./social-links-profile/) |
+| #   | Challenge                | Live Demo                                                                             | Source & Notes                          |
+| --- | ------------------------ | ------------------------------------------------------------------------------------- | --------------------------------------- |
+| 01  | **QR Code Component**    | [Live Demo](https://kibbsyyy.github.io/frontend-mentor-challenges/qr-code-component/) | [Folder & README](./qr-code-component/) |
+| 02  | **Blog Preview Card**    | [Live Demo](https://kibbsyyy.github.io/frontend-mentor-challenges/blog-preview-card/) | [Folder & README](./blog-preview-card/) |
+| 03  | **Social Links Profile** | [Live Demo](https://social-links-profile-mu-bay.vercel.app)                           |
 
 ## Repository Structure
 

@@ -31,7 +31,7 @@ Users should be able to:
 ### Links
 
 - Solution URL: [Click here](https://www.frontendmentor.io/solutions/social-links-profile-solution-using-css-and-react-7xtk6sSlgB)
-- Live Site URL: [Click here](https://<your-username>.github.io/<repo-name>/social-links-profile/)
+- Live Site URL: [Click here](https://social-links-profile-mu-bay.vercel.app)
 
 ## My process
 

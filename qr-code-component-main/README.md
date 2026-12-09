@@ -22,7 +22,7 @@ This is a solution to the [QR code component challenge on Frontend Mentor](https
 ### Links
 
 - Solution URL: [Click here](https://www.frontendmentor.io/solutions/qr-code-component-using-flexbox-BOXe5QlLPv)
-- Live Site URL: [Click here](https://<your-username>.github.io/<repo-name>/qr-code-component/)
+- Live Site URL: [Click here](https://qr-code-component-pi-murex.vercel.app)
 
 ## My process
 

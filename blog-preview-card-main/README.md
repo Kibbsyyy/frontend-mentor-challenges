@@ -30,8 +30,8 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: [https://www.frontendmentor.io/solutions/blog-review-card-solution-using-css-and-react-9LmVz472QM](https://www.frontendmentor.io/solutions/blog-review-card-solution-using-css-and-react-9LmVz472QM)
-- Live Site URL: `https://<your-username>.github.io/<repo-name>/blog-preview-card/`
+- Solution URL: [Click here](https://www.frontendmentor.io/solutions/blog-review-card-solution-using-css-and-react-9LmVz472QM)
+- Live Site URL: [Click here](https://blog-preview-card-eight-bay.vercel.app/)
 
 ## My process
 
