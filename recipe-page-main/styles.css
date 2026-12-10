@@ -145,7 +145,7 @@ table {
 }
 
 .attribution {
-  margin: 0.5rem;
+  margin: 2rem;
   font-size: 0.6rem;
   text-align: center;
 
@@ -156,7 +156,7 @@ table {
 
 @media (min-width: 31rem) {
   body {
-    padding: clamp(1.5rem, 6vw, 6rem);
+    padding: clamp(2rem, 6vw, 6rem);
   }
 
   .container {
